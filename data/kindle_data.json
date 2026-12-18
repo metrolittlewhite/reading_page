@@ -27,6 +27,22 @@
     "goals": {},
     "titles_read": [
       {
+        "asin": "JYAESO67M2SQJZVU6ZCQSWA7YNRUME6P",
+        "read_event_id": "98acb9e3-efc6-4346-a5c4-73e34a532cd9",
+        "date_read": "2026-12-17T07:19:19-08:00",
+        "content_type": "PDOC",
+        "source_origin": "KINDLE",
+        "book_uri": "UNKNOWN"
+      },
+      {
+        "asin": "FKTK7M6JLWBX6BAU2HSGIBHNYDFTFTUJ",
+        "read_event_id": "3bef2091-7afa-4592-afb6-4943ae7a1a82",
+        "date_read": "2026-12-17T07:16:38-08:00",
+        "content_type": "PDOC",
+        "source_origin": "KINDLE",
+        "book_uri": "UNKNOWN"
+      },
+      {
         "asin": "8E6544F118D7477D9F5C6EECC24D3504",
         "read_event_id": "34f34bb0-687f-4e6c-acc3-d136ac87e2d3",
         "date_read": "2025-12-28T06:48:52-08:00",
@@ -48,10 +64,17 @@
   "preferences": null,
   "urcGatingWeblabTreatment": "T1",
   "achievements_data": {
-    "daysLeftInCurrentChallenge": 15,
+    "daysLeftInCurrentChallenge": 14,
     "totalAvailableAchievements": 15,
-    "totalEarnedAchievements": 0,
+    "totalEarnedAchievements": 2,
     "achievementsDisplayAttributes": [
+      {
+        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_Bookworm_25459e2a-b1e3-3068-aafc-f86e294caae3.png",
+        "quantity": 1,
+        "title": "Bookworm",
+        "isUnrevealedMysteryAchievement": false,
+        "hasLevel": false
+      },
       {
         "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_GoldReader_ac8cd0df-960b-3141-8675-e87eac63b93f.png",
         "quantity": 0,
@@ -63,13 +86,6 @@
         "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_SilverReader_71f910a5-b211-3544-967a-3fc78c94e6de.png",
         "quantity": 0,
         "title": "Silver Reader",
-        "isUnrevealedMysteryAchievement": false,
-        "hasLevel": false
-      },
-      {
-        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_Bookish_4876ad16-8a20-36c5-8942-0e04d94b1361.png",
-        "quantity": 0,
-        "title": "Bookish",
         "isUnrevealedMysteryAchievement": false,
         "hasLevel": false
       },

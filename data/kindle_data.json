@@ -1,31 +1,50 @@
 {
   "days_read": [
-    "2025-12-28"
+    "2025-12-28",
+    "2026-12-26"
   ],
   "current_daily_streak": {
-    "duration": 0
+    "duration": 1,
+    "readingMarketplace": 1,
+    "utcEndTime": "2026-12-26T08:00:00.000Z",
+    "start": "2026-12-26T00:00:00.000Z",
+    "end": "2026-12-26T00:00:00.000Z",
+    "ttl": 1798347213
   },
   "longest_daily_streak": {
     "duration": 1,
     "readingMarketplace": 1,
-    "utcEndTime": "2025-12-28T08:00:00.000Z",
-    "start": "2025-12-28T00:00:00.000Z",
-    "end": "2025-12-28T00:00:00.000Z"
+    "utcEndTime": "2026-12-26T08:00:00.000Z",
+    "start": "2026-12-26T00:00:00.000Z",
+    "end": "2026-12-26T00:00:00.000Z"
   },
   "current_weekly_streak": {
-    "duration": 0
+    "duration": 1,
+    "readingMarketplace": 1,
+    "utcEndTime": "2026-12-26T08:00:00.000Z",
+    "start": "2026-12-26T00:00:00.000Z",
+    "end": "2026-12-26T00:00:00.000Z",
+    "ttl": 1798347213
   },
   "longest_weekly_streak": {
     "duration": 1,
     "readingMarketplace": 1,
-    "utcEndTime": "2025-12-28T08:00:00.000Z",
-    "start": "2025-12-28T00:00:00.000Z",
-    "end": "2025-12-28T00:00:00.000Z"
+    "utcEndTime": "2026-12-26T08:00:00.000Z",
+    "start": "2026-12-26T00:00:00.000Z",
+    "end": "2026-12-26T00:00:00.000Z"
   },
-  "current_weekly_streak_state": "inactive",
+  "current_weekly_streak_state": "record_streak_broken",
   "goal_info": {
     "goals": {},
     "titles_read": [
+      {
+        "asin": "2CHUPE26DQTAXUD67BUMG6KYKKWKYM3A",
+        "read_event_id": "4b6bb4cf-de41-4371-84b0-5ffc2198c8fa",
+        "date_read": "2026-12-26T00:54:54-08:00",
+        "content_type": "PDOC",
+        "source_origin": "KINDLE",
+        "book_uri": "UNKNOWN"
+      },
       {
         "asin": "JYAESO67M2SQJZVU6ZCQSWA7YNRUME6P",
         "read_event_id": "98acb9e3-efc6-4346-a5c4-73e34a532cd9",
@@ -64,37 +83,37 @@
   "preferences": null,
   "urcGatingWeblabTreatment": "T1",
   "achievements_data": {
-    "daysLeftInCurrentChallenge": 6,
+    "daysLeftInCurrentChallenge": 5,
     "totalAvailableAchievements": 15,
-    "totalEarnedAchievements": 2,
+    "totalEarnedAchievements": 4,
     "achievementsDisplayAttributes": [
       {
-        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_Bookworm_25459e2a-b1e3-3068-aafc-f86e294caae3.png",
+        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_HeadStart_cd65787c-fd83-3d0d-9dda-99be74a0da68.png",
         "quantity": 1,
-        "title": "Bookworm",
+        "title": "良好开端",
         "isUnrevealedMysteryAchievement": false,
-        "hasLevel": false
+        "hasLevel": true
       },
       {
         "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_GoldReader_ac8cd0df-960b-3141-8675-e87eac63b93f.png",
         "quantity": 0,
-        "title": "Gold Reader",
+        "title": "金牌读者",
         "isUnrevealedMysteryAchievement": false,
         "hasLevel": false
       },
       {
         "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_SilverReader_71f910a5-b211-3544-967a-3fc78c94e6de.png",
         "quantity": 0,
-        "title": "Silver Reader",
+        "title": "银牌读者",
         "isUnrevealedMysteryAchievement": false,
         "hasLevel": false
       },
       {
-        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_Bibliophile_594da21e-a9a0-3027-8cb1-b02b0a0ee2e6.png",
+        "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_PerfectMonth_e5821412-1fd6-358c-8689-16cc0f2d6682.png",
         "quantity": 0,
-        "title": "Bibliophile",
+        "title": "完美读书月",
         "isUnrevealedMysteryAchievement": false,
-        "hasLevel": false
+        "hasLevel": true
       }
     ]
   }
